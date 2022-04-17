@@ -1,6 +1,6 @@
 Welcome to the s22-Gold wiki!
 
-**Authors:** Quentin R Frazier, GIL FELICIANO
+**Authors:** Quentin R Frazier, Gil Feliciano
 
 # A Politician's Impact
 ![Website](https://img.shields.io/website?style=flat-square&up_message=A%20Politician%27s%20Impact&url=https%3A%2F%2Fbwarren.pythonanywhere.com) ![GitHub all releases](https://img.shields.io/github/downloads/myriam15/s22-Gold/total?logo=GitHub&style=flat-square)
