@@ -1,4 +1,4 @@
-# Glossary & Definitions page
+# Definitions, Acronyms and Abbreviations 
 
 -Framing: The cognitive bias that influences people's decision-making when stated differently. For instance, people are more likely to buy yogurt that states "90 percent fat-free" over one that states "10 percent fat" (Boyce, 2021).
 
