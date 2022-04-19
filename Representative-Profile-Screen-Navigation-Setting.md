@@ -36,16 +36,16 @@
 ***
 
 
-# How do I leave a Feeback?
+# How do I leave a Feedback?
 ### 1. Navigate to the navigation bar
 
   ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/ProfileNaviagtionRepresentaive3.png)
 
-### 2. Click Feeback
+### 2. Click Feedback
 
   ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/Feedback_User.PNG)
 
- _i. This will open the Feeback Form_
+ _i. This will open the Feedback Form_
 
 
 ***
