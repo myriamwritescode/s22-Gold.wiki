@@ -1,3 +1,5 @@
+**Authors:**  Gabriela Gamez
+
 # How to submit Feedback?
 ## How to fill in the Feedback form?
 ### 1. Click on the dropdown in the menu
