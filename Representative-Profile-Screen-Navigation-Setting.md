@@ -30,7 +30,7 @@
 
  ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/Representative_User_and_Multiple_Representative_Comparison.PNG)
  
-  _ii. Showing a multi-comparison graph of your value score (appearing in blue) and other Representatives( appearing respectively to leger)._
+  _ii. Showing a multi-comparison graph of your value score (appearing in blue) and other Representatives( appearing respectively to legend header)._
 
 
 ***
