@@ -24,7 +24,7 @@ _i. The bar graph shows the value score._
 
 ***
 
-# How do I leave a Feedback?
+# How to submit Feedback?
 ### 1. Navigate to the navigation bar
 ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/ValueNaviagtionRepresentaive3.png)
 ### 2. Click Feedback
