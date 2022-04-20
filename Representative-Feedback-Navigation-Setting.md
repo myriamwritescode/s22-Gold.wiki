@@ -4,7 +4,7 @@
 ## How to fill in the Feedback form?
 ### 1. Click on the dropdown in the menu
 ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/Feedback1.png)
-> _i. select the user feedback satisfaction option the apply to your satisfaction level_
+> _i. Select the user feedback satisfaction option that applies to your satisfaction level_
 
 ### 2. Click on the dropdown in the menu
 >  _i. select one of the options from Issue report options_
