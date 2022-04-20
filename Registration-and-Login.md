@@ -1,7 +1,7 @@
 # How to Register
 1. Navigate to https://bwarren.pythonanywhere.com/
 2. Click Signup 
-3. Enter registration information.
+3. Enter registration information
 4. Click Register Account and you're all set!
 
 # How to Login
