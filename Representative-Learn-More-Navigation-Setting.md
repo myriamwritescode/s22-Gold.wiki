@@ -53,7 +53,7 @@
 
 ***
 
-# How to submit Feedback?
+# Where to submit Feedback?
 
 ### 1. Navigate to the navigation bar
 
