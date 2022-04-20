@@ -3,11 +3,14 @@
 # How to submit Feedback?
 ## How to fill in the Feedback form?
 ### 1. Click on the dropdown in the menu
-![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/Feedback1.png)
 > _i. Select one of the user feedback satisfaction option_
+
+![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/Feedback1.png)
+
 
 ### 2. Click on the dropdown in the menu
 >  _i. select one of the options from Issue report options_
+
 ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/ReportIssue2.png)
 > > _a. **select None** if there were no issues to report_
 
