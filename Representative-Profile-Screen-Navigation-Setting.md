@@ -36,7 +36,7 @@
 ***
 
 
-# How to submit Feedback?
+# Where to submit Feedback?
 ### 1. Navigate to the navigation bar
 
   ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/ProfileNaviagtionRepresentaive3.png)
