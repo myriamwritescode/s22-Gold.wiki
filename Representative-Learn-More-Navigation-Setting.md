@@ -53,7 +53,8 @@
 
 ***
 
-# How do I leave a Feedback?
+# How to submit Feedback?
+
 ### 1. Navigate to the navigation bar
 
 ![](https://github.com/myriam15/s22-Gold/blob/main/wiki_images/RepresentativeUserInterface/details_images/LearnMoreNaviagtionRepresentaive3.png)
