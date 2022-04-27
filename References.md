@@ -12,7 +12,7 @@
 
 7. Vote smart | LinkedIn. (n.d.). Retrieved January 25, 2022, from https://www.linkedin.com/company/project-vote-smart
 
-8. The Voter's Self Defense System. Vote Smart. (n.d.). Retrieved January 25, 2022, from https://justfacts.”VoteSmart” .org/about/
+8. The Voter's Self Defense System. Vote Smart. (n.d.). Retrieved January 25, 2022, from https://justfacts.”VoteSmart”.org/about/
 
 9. Wikimedia Foundation. (2021, November 21). Vote smart. Wikipedia. Retrieved January 25, 2022, from https://en.wikipedia.org/wiki/Vote_Smart
 
